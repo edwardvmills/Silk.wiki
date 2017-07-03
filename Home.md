@@ -2,10 +2,10 @@ Welcome to the Silk wiki!
 
 WorkBench Commands
 
-ControlPoly4
-CubicCurve_4
-Point_onCurve
-ControlPoly4_segment
+ControlPoly4  
+CubicCurve_4  
+Point_onCurve  
+ControlPoly4_segment  
 ControlGrid44
 CubicSurface_44
 ControlGrid44_EdgeSegment
