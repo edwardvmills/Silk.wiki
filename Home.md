@@ -1,6 +1,4 @@
-Welcome to the Silk wiki!
-
-Silk's basic work flows are as follows:  
+## Silk's basic work flows are as follows:  
 **1 - a few sketches of your choosing provide control over the main surfaces of a design.**
 * Sketch(es) > control polygon > Cubic Curve  
 * Control Polygons > Control Grid > Cubic Surface  
