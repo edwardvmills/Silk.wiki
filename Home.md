@@ -1,14 +1,14 @@
 Welcome to the Silk wiki!
 
 Silk's basic work flows are as follows:  
-1 a few sketches of your choosing provide control over the main surfaces of a design.
+**1 - a few sketches of your choosing provide control over the main surfaces of a design.**
 * Sketch(es) > control polygon > Cubic Curve  
 * Control Polygons > Control Grid > Cubic Surface  
 
 ![Bezier main surface modeling](https://github.com/edwardvmills/NURBSlib_EVM/blob/master/development_FC_models/parametric/FreeCAD%200.17.9528/Bezier%20Primary%20Surfaces%20By%20Master%20Layout%20Sketch.gif?raw=true)
 
   
-2 subdivide the main surfaces and blend the corners
+**2 - subdivide the main surfaces and blend the corners**
 * Cubic Curve > Points On Curve > Curve Segment Control Polygon  
 * Various methods to blend Control Polygons and Control Grids  
 
