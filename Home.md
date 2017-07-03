@@ -3,7 +3,7 @@
 * Sketch(es) > Control Polygon  
 * Control Polygon > Cubic Curve  
 * Control Polygons > Control Grid  
-*Control Grid > Cubic Surface 
+* Control Grid > Cubic Surface 
 
 ![Bezier main surface modeling](https://github.com/edwardvmills/NURBSlib_EVM/blob/master/development_FC_models/parametric/FreeCAD%200.17.9528/Bezier%20Primary%20Surfaces%20By%20Master%20Layout%20Sketch.gif?raw=true)
 
