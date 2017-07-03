@@ -1,5 +1,10 @@
 Welcome to the Silk wiki!
 
+Silk's basic work flows are as follows:  
+*Sketch(es) > control polygon > Cubic Curve
+*Cubic Curve > Points On Curve > Curve Segment Control Polygon
+*Control Polygons > Control Grid > Cubic Surface
+
 WorkBench Commands
 
 ControlPoly4  
