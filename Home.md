@@ -12,6 +12,5 @@ Silk's basic work flows are as follows:
 * Cubic Curve > Points On Curve > Curve Segment Control Polygon  
 * Various methods to blend Control Polygons and Control Grids  
 
-![Blending the Main Surfaces]
-(https://github.com/edwardvmills/NURBSlib_EVM/blob/master/development_FC_models/parametric/FreeCAD%200.17.9528/Bezier%20primary%20Surface%20Volume%2066-07.bmp.png?raw=true)
+![Blending the Main Surfaces](https://github.com/edwardvmills/NURBSlib_EVM/blob/master/development_FC_models/parametric/FreeCAD%200.17.9528/Bezier%20primary%20Surface%20Volume%2066-07.bmp.png?raw=true)
 
