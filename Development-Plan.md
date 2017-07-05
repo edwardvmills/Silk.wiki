@@ -1,4 +1,4 @@
-Ready:
+Ready (for cubics):
 - FreeCAD Sketcher as interface to define NURBS control polygons.
 - Control Polygon Objects linked to Sketch(es)
 - Cubic Curve object linked to Control Polygons
@@ -14,10 +14,11 @@ Needed:
 - convenience: more point on curve methods (at curve intersection, surface intersection, etc)
 - convenience: point on surface methods
 - convenience: more segmenting methods
-- convenience
 
 - modeling tool: isoline extraction
+- modeling tool: crude normal offset. maintains order and pole count.
 
 - core function: non degenerate triangle by joining of three quadrangles
 - core function: 5 face blending strategy
+- core function: 6 face blending strategy
 
