@@ -1,10 +1,10 @@
-[home](https://github.com/edwardvmills/Silk/wiki)
+###[Home](https://github.com/edwardvmills/Silk/wiki)
 
-[development plan](https://github.com/edwardvmills/Silk/wiki/Development-Plan)
+###[Development Plan](https://github.com/edwardvmills/Silk/wiki/Development-Plan)
 
 ### FreeCAD 3D Sketching
 
-### WorkBench Commands
+### WorkBench Command Reference
 ControlPoly4  
 CubicCurve_4  
 Point_onCurve  
