@@ -15,4 +15,4 @@
 ![Blending the Main Surfaces](https://github.com/edwardvmills/NURBSlib_EVM/blob/master/development_FC_models/parametric/FreeCAD%200.17.9528/Bezier%20primary%20Surface%20Volume%2066-07.bmp.png?raw=true)  
 The model above shows the blending of a corner where three surfaces meet. A large 'radius' blends the top to the front surface, but the top-to-left and left-to-front surfaces have a small blend 'radius'. This model is G2 smooth or better along 95% of its seams (by seam length, approximately). The current technique does have some flaws, but they are fairly well understood and there is a clear plan to fix them. 
 
-For a detailed summary of what is implemented and planned, please see the [development plan](https://github.com/edwardvmills/Silk/wiki/Development-Path)
+For a detailed summary of what is implemented and planned, please see the [development plan](https://github.com/edwardvmills/Silk/wiki/Development-Plan)
