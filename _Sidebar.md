@@ -1,6 +1,6 @@
-###[Home](https://github.com/edwardvmills/Silk/wiki)
+### [Home](https://github.com/edwardvmills/Silk/wiki)
 
-###[Development Plan](https://github.com/edwardvmills/Silk/wiki/Development-Plan)
+### [Development Plan](https://github.com/edwardvmills/Silk/wiki/Development-Plan)
 
 ### FreeCAD 3D Sketching
 
