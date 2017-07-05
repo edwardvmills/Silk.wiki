@@ -1,5 +1,7 @@
 [home](https://github.com/edwardvmills/Silk/wiki)
 
+[development plan](https://github.com/edwardvmills/Silk/wiki/Development-Plan)
+
 ### FreeCAD 3D Sketching
 
 ### WorkBench Commands
