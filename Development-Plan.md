@@ -16,7 +16,7 @@ Needed:
 - convenience: more segmenting methods
 - modeling tool: isoline extraction
 - modeling tool: crude normal offset. maintains order and pole count.
-- core function: non degenerate triangle by joining of three quadrangles
+- core function: non degenerate triangle by joining of three quadrangles < CURRENT FOCUS
 - core function: 5 face blending strategy
 - core function: 6 face blending strategy
 
