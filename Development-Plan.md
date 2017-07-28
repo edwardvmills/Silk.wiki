@@ -20,5 +20,6 @@ Needed:
 - modeling tool: add control points to curves and surfaces to give additional design freedom away from the seams
 - core function: 5 face blending strategy << NEXT FOCUS
 - core function: 6 face blending strategy
+- core function: automatic G3 'seeking' for 6 point poly based curves and surfaces. There are 2 degrees of freedom remaining, so this is possible in many cases, though not all. Of the possible case, some will result in aesthetically unacceptable solutions. This function can probably use a numerical method instead of an exact algebraic solution.
 - core function: raise degree as needed to improve internal continuity (curvature comb breaks at internal knots)
 - modeling tool: add control points to curves and surfaces to give additional design freedom away from the seams
