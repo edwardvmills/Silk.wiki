@@ -9,7 +9,7 @@ Ready (for cubics, partial weight support):
 - 2 face seam blending with automatic G2 output
 - methods to tune corner and seam blends (G3+ output is sometimes possible)
 - method to blend the corner formed by 3 faces (includes a degenerate surface, impact can sometimes be minimized)
-- non degenerate triangle by joining of three quadrangles (functioning prototype, situation is still fluid)
+- non degenerate triangle by joining of three quadrangles (functioning prototype, situation is still fluid) << STILL CURRENT FOCUS
 
 Needed:
 - convenience: more point on curve methods (at curve intersection, surface intersection, etc)
