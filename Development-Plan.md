@@ -15,7 +15,7 @@ Needed:
 - convenience: more point on curve methods (at curve intersection, surface intersection, etc)
 - convenience: point on surface methods
 - convenience: more segmenting methods
-- convenience: automatically cut out the inner 1/3 of the 3Quad triangle, add new 3Quad triangle inside to reduce cener defect
+- convenience: automatically cut out the inner 1/3 of the 3Quad triangle, add new 3Quad triangle inside to reduce center defect
 - modeling tool: isoline extraction
 - modeling tool: crude normal offset. maintains order and pole count.
 - modeling tool: add control points to curves and surfaces to give additional design freedom away from the seams
