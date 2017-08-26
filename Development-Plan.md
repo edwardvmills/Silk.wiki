@@ -24,4 +24,3 @@ Needed:
 - core function: 6 face blending strategy
 - core function: automatic G3 'seeking' for 6 point poly based curves and surfaces. This function can probably use a numerical method instead of an exact algebraic solution.
 - core function: raise degree as needed to improve continuity, both at the seams, and at internal knots.
-- modeling tool: add control points to curves and surfaces to give additional design freedom away from the seams
