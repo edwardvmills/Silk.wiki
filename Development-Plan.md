@@ -10,7 +10,7 @@ Ready (for cubics, partial weight support):
 - methods to tune corner and seam blends (G3+ output is sometimes possible)
 - method to blend the corner formed by 3 faces (includes a degenerate surface OR aFreeCAD Surface workbench 'Filling' surface, impact can sometimes be minimized)
 - method to blend the corner formed by 5 faces (includes a FreeCAD Surface workbench 'Filling' surface, impact can sometimes be minimized)
-- cap N sided fillet with non degenerate NStar by joining of N quadrangles. This is intended to fill small holes that are nearly flat. This NStar is G2 to the edges of the hole, but has a serious defect in the center of the star. Use to quickly fill 3, 5, 6...N sided holes _between blended edges_
+- cap N sided fillet with non degenerate NStar by joining of N quadrangles. This is intended to fill small holes that are nearly flat. This NStar is G2 to the edges of the hole, but has a serious defect in the center of the star. Use to quickly fill 3, 5, 6...N sided holes _between blended edges_. These are not high quality constructions, but they may be useful to 'rough in' a blended design before applying more refined techniques.
 
 Needed:
 - convenience: more point on curve methods (at curve intersection, surface intersection, etc)
